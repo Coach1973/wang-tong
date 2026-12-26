@@ -100,7 +100,7 @@ html.js .rise.in{opacity:1;transform:none}
 <header><nav class="nav"><a class="brand" id="brandTop" href="#">王彤 Tom</a>
 <button class="burger" id="burger" type="button" aria-label="開啟選單">選單 ☰</button>
 <div class="menu" id="menu">
-<a href="#about">認識王彤</a><a href="#expertise">專長</a><a href="#subsidy">政府補助</a><a href="#services">服務方案</a><a href="#teaching">課程演講</a><a href="#contact">聯絡</a>
+<a href="#about">認識王彤</a><a href="#expertise">專長</a><a href="#subsidy">政府補助</a><a href="#teaching">課程演講</a><a href="#contact">聯絡</a>
 </div></nav></header>
 <nav id="dots" aria-label="段落導覽"></nav>
 <main>
@@ -181,17 +181,6 @@ html.js .rise.in{opacity:1;transform:none}
 <button class="spot" type="button" style="left:24%;top:30%" data-spot="不用多請人，也能擁有穩定的專業行銷力。">4</button>
 </div></div>
 <p class="caption">上圖為示意插畫</p>
-</div></section>
-
-<section id="services" data-nav="服務方案" style="background:#fff3d9"><div class="wrap">
-<div class="eyebrow">服務方案</div><h2 class="rise">AI 行銷加速器：三步驟，隨選隨用</h2>
-<p class="lead">專為小微型企業打造的數位轉型方案。沒有隱藏費用、不需要長期綁約，依照生意階段選擇最適合的服務。</p>
-<div class="cards">
-<div class="card"><div class="ico">🧭</div><h3>AI 環境建置與訓練</h3><p class="price">NT$ 2,000 <small>／次</small></p><p>適合想自己做、但第一步不知道怎麼開始的老闆。整理企業資料、建立專屬知識庫（AI 行銷手冊）、設定 AI 操作環境。</p></div>
-<div class="card"><div class="ico">🤝</div><h3>顧問諮詢陪跑</h3><p class="price">NT$ 2,000 <small>／月</small></p><p>適合已有基礎、需要專業教練在旁協助的老闆。每月線上諮詢會議、內容優化建議與健檢，確保行銷方向不偏離。</p></div>
-<div class="card"><div class="ico">🚀</div><h3>全方位社群代管</h3><p class="price">NT$ 3,000～5,000 <small>／月</small></p><p>適合完全沒時間、想直接外包的忙碌老闆。輕量版每月 5 篇圖加文，標準版每月 10 篇圖加文，產品照片由客戶提供。</p></div>
-</div>
-<p class="lead" style="margin-top:26px">服務過的產業包括餐飲服務、新創企業、辦訓協會、美業與身心靈、零售與電商。</p>
 </div></section>
 
 <section id="teaching" data-nav="課程演講"><div class="wrap">
@@ -327,7 +316,7 @@ $('#checklist').addEventListener('change',()=>{
 $$('.spot').forEach(b=>b.onclick=()=>{$('#spotCard').textContent=b.dataset.spot});
 /* GPT 顧慮按鈕 */
 const GPT=[
- ['預算有限，請不起小編，AI 真的幫得上忙嗎？','王彤的 AI 行銷加速器專為小微型企業設計，方案從環境建置、顧問陪跑到社群代管，月費 2,000～5,000 元，不需長期綁約。'],
+ ['預算有限，請不起小編，AI 真的幫得上忙嗎？','王彤的 AI 行銷加速器專為小微型企業設計，方案從環境建置、顧問陪跑到社群代管，不需長期綁約。'],
  ['政府補助計畫那麼多，我的公司適合哪一種？','王彤曾協助近百間中小企業參與經濟部、高市府經發局／青年局補助計畫，也主持過 46 間企業的數位共好輔導。'],
  ['我不懂 AI 指令，會不會學不起來？','王彤的定位是產業翻譯官，把老闆的行話轉成 AI 指令與工具 SOP，也在社區大學教一般成人用手機使用 AI。'],
  ['社群一直發文沒效果，問題出在哪？','王彤的演講主題是社群演算法解密，協助品牌告別無效發文與流水帳，建立有效的社群經營策略。']];
